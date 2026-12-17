@@ -1,12 +1,5 @@
 [
  {
-  "init": "2026-10-17T00:00:00Z",
-  "nMembers": 31,
-  "membersWithSystem": 3,
-  "peakSevereFraction": 0.065,
-  "maxWs": 28.2
- },
- {
   "init": "2026-10-18T00:00:00Z",
   "nMembers": 31,
   "membersWithSystem": 8,
@@ -418,5 +411,12 @@
   "membersWithSystem": 6,
   "peakSevereFraction": 0.065,
   "maxWs": 35.4
+ },
+ {
+  "init": "2026-12-17T00:00:00Z",
+  "nMembers": 31,
+  "membersWithSystem": 11,
+  "peakSevereFraction": 0.065,
+  "maxWs": 29.5
  }
 ]
